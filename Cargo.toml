@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/agy-core", "crates/agy-tui"]
+resolver = "2"
